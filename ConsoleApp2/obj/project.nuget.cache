@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "a/kUQUltD8g=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\VIVOBOOK PTO\\Desktop\\c#\\ConsoleApp2\\ConsoleApp2.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\VIVOBOOK PTO\\.nuget\\packages\\microsoft.dotnet.ilcompiler\\8.0.22\\microsoft.dotnet.ilcompiler.8.0.22.nupkg.sha512",
+    "C:\\Users\\VIVOBOOK PTO\\.nuget\\packages\\microsoft.net.illink.tasks\\8.0.22\\microsoft.net.illink.tasks.8.0.22.nupkg.sha512",
+    "C:\\Users\\VIVOBOOK PTO\\.nuget\\packages\\runtime.win-x64.microsoft.dotnet.ilcompiler\\8.0.22\\runtime.win-x64.microsoft.dotnet.ilcompiler.8.0.22.nupkg.sha512"
+  ],
+  "logs": []
+}
